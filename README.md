@@ -4,8 +4,6 @@
 <p align="center">
 <a href="#tech">Technologies</a>
 <a href="#started">Getting Started</a>
-<!-- <a href="#routes">API Endpoints</a> -->
-<!-- <a href="#colab">Collaboration</a> -->
 <a href="#contribute">Contribute</a>
 
 </p>
@@ -62,28 +60,3 @@ How to start this project
 npm run dev
 ```
  
-
-
- 
-<h2 id="contribute">📫 Contribute</h2>
-
-
-
-1. `git clone https://github.com/TechBuilderTeam/Project-Syncify.git`
-2. `git checkout -b your_branch_name`
-3. Follow commit patterns
-4. Open a Pull Request explaining the problem solved or feature made, if exists, append a screenshot of visual modifications and wait for the review!
- 
-<h3>Documentations that might help</h3>
-
-[📝 How to create a Pull Request](#)
-```bash
-git pull
-```
-[💾 Commit pattern](#)
-```bash
-git add .
-git commit -m"your commit title"
-git push
-```
-
