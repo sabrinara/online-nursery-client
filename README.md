@@ -1,4 +1,4 @@
-<h1 align="center" style="font-weight: bold;">NatureNest 💻</h1>
+<h1 align="center" style="font-weight: bold;">NatureNest 🪴</h1>
 <p align="center">Nature Nest is a Online Plant Nursery Website </p>
 <a href="https://naturenest-online-nursery.netlify.app" align="center">Live Site.</a>
 <p align="center">
