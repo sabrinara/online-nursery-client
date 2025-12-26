@@ -105,8 +105,8 @@ const AllClients = () => {
     };
 
     return (
-        <div className="md:p-6">
-            <div className="mb-6 hidden md:flex flex-col md:flex-row-reverse justify-center items-center md:h-[67vh] bg-green-50 py-2 ">
+        <div className="md:p-6 container mx-auto">
+            <div className="mb-6 hidden md:flex flex-col md:flex-row-reverse justify-center items-center md:h-[44vh] bg-green-50 py-2 ">
                 <div className="w-full md:w-1/2 p-10 md:p-0 md:mx-10 transition duration-500 ease-in-out transform hover:-translate-y-1 hover:scale-105">
                     <h5 className="font-jost text-xs md:text-base text-green-900 font-medium md:pb-2 tracking-widest uppercase ml-6 md:ml-1">Naturenest</h5>
                     <h2 className="text-2xl md:text-6xl font-bold md:mb-2 text-green-950">
@@ -117,14 +117,14 @@ const AllClients = () => {
                     </p>
                 </div>
                 <div className="w-full md:w-1/2">
-                    <img src={"https://i.ibb.co/84d5YmV/people2.jpg"} alt="People" className="w-full md:h-[65vh] transition duration-500 ease-in-out transform hover:-translate-y-1 hover:scale-105" />
+                    <img src={"https://i.ibb.co/84d5YmV/people2.jpg"} alt="People" className="w-full md:h-[44vh] transition duration-500 ease-in-out transform hover:-translate-y-1 hover:scale-105" />
                 </div>
             </div>
             <div className="relative mb-6 flex md:hidden flex-col md:flex-row-reverse justify-center items-center md:h-[67vh] bg-green-50 py-2 "
                 style={{
                     backgroundImage: `url("https://i.ibb.co/84d5YmV/people2.jpg")`,
                     backgroundPosition: "center",
-                    height: "36vh",
+                    height: "20vh",
                     backgroundSize: "cover",
                     opacity: "0.9",
                 }}

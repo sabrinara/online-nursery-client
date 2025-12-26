@@ -132,11 +132,11 @@ const Payment = () => {
     };
 
     return (
-        <div className="flex flex-col md:flex-row items-center justify-center">
+        <div className="flex flex-col md:flex-row items-center justify-center mx-auto container">
             <div className="w-1/2">
                 <Lottie animationData={payment} loop={true} />
             </div>
-            <div className="w-1/2 flex flex-col gap-4 mx-10">
+            <div className="w-1/2 flex flex-col gap-4 ">
                 <Card className="w-[350px] md:w-[500px] bg-green-950 md:bg-transparent md:backdrop-blur-md my-10">
                     <CardHeader>
                         <CardTitle className="text-green-950 text-center text-3xl">Payment</CardTitle>

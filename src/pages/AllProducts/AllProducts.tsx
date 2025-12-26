@@ -4,7 +4,7 @@ import allProductsImage from "../../../public/allproducts.jpg";
 
 const AllProducts = () => {
   return (
-  <div className="flex flex-col items-center justify-center">
+  <div className="flex flex-col items-center justify-center mx-auto container">
       <div className="relative w-full h-[50vh] md:h-[60vh] bg-no-repeat bg-center bg-cover" 
     style={{
       backgroundImage: `url(${allProductsImage})`,

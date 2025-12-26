@@ -7,8 +7,8 @@ const AllCategories = () => {
     const location = useLocation();
    const noAllCategory = location.pathname.endsWith("allcategories");
     return (
-        <div className="">
-            <div className="hidden md:flex items-center justify-between bg-green-50 mx-6">
+        <div className="mx-auto container">
+            <div className="hidden md:flex items-center justify-between bg-green-50 ">
                 <div className="mx-6 ">
                     <h5 className="font-jost text-base font-medium md:pb-2 tracking-widest text-green-900 mt-6 uppercase">NatureNEst Categories</h5>
                     <h1 className="text-3xl md:text-6xl font-bold md:mb-2 text-green-900 ">Explore More <br /> Categories</h1>
@@ -16,7 +16,7 @@ const AllCategories = () => {
                 </div>
                 <div className="flex ">
                   
-                    <img src={`https://i.ibb.co.com/JFYJH89/categorybanner1.jpg`} className="h-[70vh] w-[110vh]  lg:flex" alt="" />
+                    <img src={`https://i.ibb.co.com/JFYJH89/categorybanner1.jpg`} className="h-[60vh] w-[80vh]  lg:flex" alt="" />
                 </div>
             </div>
             <div className="flex md:hidden flex-col items-center justify-center">

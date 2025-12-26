@@ -46,7 +46,7 @@ const FAQ = () => {
 
     ]
     return (
-        <div>
+        <div className="mx-auto container">
            <div className="flex flex-col items-center justify-center mt-10">
             <FaQuestionCircle className="text-5xl"/>
             <h1 className="font-serif mt-2 text-3xl md:text-5xl mx-10 text-center mb-6">Frequently Asked Questions</h1>

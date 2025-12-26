@@ -47,9 +47,10 @@ const MosaicImageGallery = () => {
             )}
             <div className="py-10">
                 <ResponsiveMasonry
-                    columnsCountBreakPoints={{ 350: 1, 750: 2, 900: 3, 1200: 4, 1500: 5 }}
+                    columnsCountBreakPoints={{ 350: 1, 750: 2, 900: 3, 1200: 4 }}
+                    className="w-full"
                 >
-                    <Masonry gutter="24px" className="">
+                    <Masonry gutter="24px" className="w-full">
                         {orders?.slice(0, 8)?.map((item: TOrders, index: number) => {
 
                             if (index % 2 === 0) {
